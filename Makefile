@@ -25,7 +25,7 @@ else
   endif
 endif
 
-all: $(BUNDLE)/$(NAME)$(LIB_EXT) $(BUNDLE)/manifest.ttl $(BUNDLE)/$(NAME).ttl modgui-bundle
+all: $(BUNDLE)/$(NAME)$(LIB_EXT) $(BUNDLE)/manifest.ttl $(BUNDLE)/$(NAME).ttl $(BUNDLE)/presets.ttl modgui-bundle
 
 $(BUNDLE):
 	mkdir -p $(BUNDLE)
@@ -37,6 +37,9 @@ $(BUNDLE)/manifest.ttl: manifest.ttl.in | $(BUNDLE)
 	sed 's/@LIB_EXT@/$(LIB_EXT)/' $< > $@
 
 $(BUNDLE)/$(NAME).ttl: $(NAME).ttl | $(BUNDLE)
+	cp $< $@
+
+$(BUNDLE)/presets.ttl: presets.ttl | $(BUNDLE)
 	cp $< $@
 
 modgui-bundle: modgui.ttl $(wildcard modgui/*) | $(BUNDLE)

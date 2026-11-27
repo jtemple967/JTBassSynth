@@ -1,7 +1,6 @@
 # JTBassSynth (LV2)
 
-A monophonic, pitch-tracking bass synth effect modeled on MXR-style bass synth pedals.
-It takes mono audio in and sends mono audio out. It has eight voices, a resonant 4-pole
+A monophonic, pitch-tracking bass synth effect that takes mono audio in and sends mono audio out. It has eight voices, a resonant 4-pole
 ladder filter with an envelope sweep, an attack swell, glide and separate Dry and Synth levels.
 
 ## Signal flow
@@ -126,6 +125,25 @@ scp -r JTBassSynth.lv2 root@192.168.51.1:/root/.lv2/
 Restart the MOD service (or reboot), and it will appear under *JT → Bass Synth*.
 For desktop previews, the plugin works in [MOD Desktop](https://mod.audio/desktop/) using a
 native build.
+
+### Factory presets
+
+The bundle ships six presets: Classic Squelch, 70s Funk, Sub Foundation, Slow Swell,
+Octave Lead and Fuzz Synth. They use the standard LV2 presets extension, so they appear in
+the plugin's preset menu in MOD, piStomp and any other host built on `mod-ui`/`mod-host`, as
+well as in desktop hosts such as Ardour, Carla and Reaper.
+
+To add or change a preset:
+
+1. Add a block to `presets.ttl` with a new URI (`<https://github.com/jtemple967/JTBassSynth#preset-…>`),
+   an `rdfs:label` and a `pset:value` for **every** control port symbol.
+2. Add a matching three-line entry for the same URI in `manifest.ttl.in`. Hosts only find
+   presets listed in the manifest.
+3. Rebuild and redeploy the whole `JTBassSynth.lv2` folder.
+
+Never change or reuse a preset URI once released, because saved pedalboards refer to presets
+by URI. Presets you save on the device are stored separately by MOD as user presets, and
+they aren't affected when you update the factory presets.
 
 ### Playing tips
 

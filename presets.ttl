@@ -1,0 +1,103 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Factory presets. Every preset sets every control port so loading one
+# fully replaces the current settings. Each preset must also be listed in
+# manifest.ttl.in, or hosts will not find it.
+
+<https://github.com/jtemple967/JTBassSynth#preset-classic-squelch>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:label "Classic Squelch" ;
+	lv2:port
+		[ lv2:symbol "dry" ;         pset:value 0.3 ] ,
+		[ lv2:symbol "synth" ;       pset:value 0.8 ] ,
+		[ lv2:symbol "voice" ;       pset:value 2 ] ,
+		[ lv2:symbol "filter" ;      pset:value 200.0 ] ,
+		[ lv2:symbol "resonance" ;   pset:value 0.6 ] ,
+		[ lv2:symbol "attack" ;      pset:value 2.0 ] ,
+		[ lv2:symbol "decay" ;       pset:value 250.0 ] ,
+		[ lv2:symbol "env_amount" ;  pset:value 0.7 ] ,
+		[ lv2:symbol "sensitivity" ; pset:value -48.0 ] ,
+		[ lv2:symbol "glide" ;       pset:value 0.0 ] .
+
+<https://github.com/jtemple967/JTBassSynth#preset-70s-funk>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:label "70s Funk" ;
+	lv2:port
+		[ lv2:symbol "dry" ;         pset:value 0.05 ] ,
+		[ lv2:symbol "synth" ;       pset:value 0.8 ] ,
+		[ lv2:symbol "voice" ;       pset:value 2 ] ,
+		[ lv2:symbol "filter" ;      pset:value 180.0 ] ,
+		[ lv2:symbol "resonance" ;   pset:value 0.55 ] ,
+		[ lv2:symbol "attack" ;      pset:value 2.0 ] ,
+		[ lv2:symbol "decay" ;       pset:value 220.0 ] ,
+		[ lv2:symbol "env_amount" ;  pset:value 0.5 ] ,
+		[ lv2:symbol "sensitivity" ; pset:value -42.0 ] ,
+		[ lv2:symbol "glide" ;       pset:value 5.0 ] .
+
+<https://github.com/jtemple967/JTBassSynth#preset-sub-foundation>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:label "Sub Foundation" ;
+	lv2:port
+		[ lv2:symbol "dry" ;         pset:value 0.7 ] ,
+		[ lv2:symbol "synth" ;       pset:value 0.6 ] ,
+		[ lv2:symbol "voice" ;       pset:value 4 ] ,
+		[ lv2:symbol "filter" ;      pset:value 150.0 ] ,
+		[ lv2:symbol "resonance" ;   pset:value 0.1 ] ,
+		[ lv2:symbol "attack" ;      pset:value 3.0 ] ,
+		[ lv2:symbol "decay" ;       pset:value 400.0 ] ,
+		[ lv2:symbol "env_amount" ;  pset:value 0.1 ] ,
+		[ lv2:symbol "sensitivity" ; pset:value -50.0 ] ,
+		[ lv2:symbol "glide" ;       pset:value 0.0 ] .
+
+<https://github.com/jtemple967/JTBassSynth#preset-slow-swell>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:label "Slow Swell" ;
+	lv2:port
+		[ lv2:symbol "dry" ;         pset:value 0.2 ] ,
+		[ lv2:symbol "synth" ;       pset:value 0.8 ] ,
+		[ lv2:symbol "voice" ;       pset:value 6 ] ,
+		[ lv2:symbol "filter" ;      pset:value 600.0 ] ,
+		[ lv2:symbol "resonance" ;   pset:value 0.3 ] ,
+		[ lv2:symbol "attack" ;      pset:value 600.0 ] ,
+		[ lv2:symbol "decay" ;       pset:value 1500.0 ] ,
+		[ lv2:symbol "env_amount" ;  pset:value 0.2 ] ,
+		[ lv2:symbol "sensitivity" ; pset:value -50.0 ] ,
+		[ lv2:symbol "glide" ;       pset:value 60.0 ] .
+
+<https://github.com/jtemple967/JTBassSynth#preset-octave-lead>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:label "Octave Lead" ;
+	lv2:port
+		[ lv2:symbol "dry" ;         pset:value 0.4 ] ,
+		[ lv2:symbol "synth" ;       pset:value 0.7 ] ,
+		[ lv2:symbol "voice" ;       pset:value 5 ] ,
+		[ lv2:symbol "filter" ;      pset:value 900.0 ] ,
+		[ lv2:symbol "resonance" ;   pset:value 0.4 ] ,
+		[ lv2:symbol "attack" ;      pset:value 3.0 ] ,
+		[ lv2:symbol "decay" ;       pset:value 300.0 ] ,
+		[ lv2:symbol "env_amount" ;  pset:value 0.5 ] ,
+		[ lv2:symbol "sensitivity" ; pset:value -45.0 ] ,
+		[ lv2:symbol "glide" ;       pset:value 25.0 ] .
+
+<https://github.com/jtemple967/JTBassSynth#preset-fuzz-synth>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:label "Fuzz Synth" ;
+	lv2:port
+		[ lv2:symbol "dry" ;         pset:value 0.2 ] ,
+		[ lv2:symbol "synth" ;       pset:value 0.7 ] ,
+		[ lv2:symbol "voice" ;       pset:value 7 ] ,
+		[ lv2:symbol "filter" ;      pset:value 350.0 ] ,
+		[ lv2:symbol "resonance" ;   pset:value 0.65 ] ,
+		[ lv2:symbol "attack" ;      pset:value 1.0 ] ,
+		[ lv2:symbol "decay" ;       pset:value 200.0 ] ,
+		[ lv2:symbol "env_amount" ;  pset:value 0.75 ] ,
+		[ lv2:symbol "sensitivity" ; pset:value -45.0 ] ,
+		[ lv2:symbol "glide" ;       pset:value 0.0 ] .

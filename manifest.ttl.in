@@ -1,7 +1,40 @@
 @prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <https://github.com/jtemple967/JTBassSynth>
 	a lv2:Plugin ;
 	lv2:binary <JTBassSynth@LIB_EXT@> ;
 	rdfs:seeAlso <JTBassSynth.ttl> , <modgui.ttl> .
+
+# Factory presets (port values live in presets.ttl)
+
+<https://github.com/jtemple967/JTBassSynth#preset-classic-squelch>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/jtemple967/JTBassSynth#preset-70s-funk>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/jtemple967/JTBassSynth#preset-sub-foundation>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/jtemple967/JTBassSynth#preset-slow-swell>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/jtemple967/JTBassSynth#preset-octave-lead>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/jtemple967/JTBassSynth#preset-fuzz-synth>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+	rdfs:seeAlso <presets.ttl> .

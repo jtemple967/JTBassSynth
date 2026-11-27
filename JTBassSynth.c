@@ -1,8 +1,7 @@
 /*
  * JTBassSynth - LV2 plugin
  *
- * A monophonic, pitch-tracking bass synthesizer effect in the spirit of the
- * MXR bass synth pedals:
+ * A monophonic, pitch-tracking bass synthesizer effect:
  *
  *   input -> HPF -> LPF -> decimate to ~6 kHz -> YIN period detector -> glide
  *                                                                     |
