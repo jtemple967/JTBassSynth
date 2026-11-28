@@ -6,6 +6,22 @@
 # fully replaces the current settings. Each preset must also be listed in
 # manifest.ttl.in, or hosts will not find it.
 
+<https://github.com/jtemple967/JTBassSynth#preset-chameleon>
+        a pset:Preset ;
+        lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+        rdfs:label "Chameleon" ;
+        lv2:port
+                [ lv2:symbol "dry" ;         pset:value 0.0 ] ,
+                [ lv2:symbol "synth" ;       pset:value 0.77 ] ,
+                [ lv2:symbol "voice" ;       pset:value 1 ] ,
+                [ lv2:symbol "filter" ;      pset:value 300.0 ] ,
+                [ lv2:symbol "resonance" ;   pset:value 0.52 ] ,
+                [ lv2:symbol "attack" ;      pset:value 1.0 ] ,
+                [ lv2:symbol "decay" ;       pset:value 281.15 ] ,
+                [ lv2:symbol "env_amount" ;  pset:value 0.6 ] ,
+                [ lv2:symbol "sensitivity" ; pset:value -42.86 ] ,
+                [ lv2:symbol "glide" ;       pset:value 0.0 ] .
+
 <https://github.com/jtemple967/JTBassSynth#preset-classic-squelch>
 	a pset:Preset ;
 	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;

@@ -9,6 +9,11 @@
 
 # Factory presets (port values live in presets.ttl)
 
+<https://github.com/jtemple967/JTBassSynth#preset-chameleon>
+        a pset:Preset ;
+        lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
+        rdfs:seeAlso <presets.ttl> .
+
 <https://github.com/jtemple967/JTBassSynth#preset-classic-squelch>
 	a pset:Preset ;
 	lv2:appliesTo <https://github.com/jtemple967/JTBassSynth> ;
