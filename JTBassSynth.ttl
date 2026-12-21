@@ -10,6 +10,7 @@
 <https://github.com/jtemple967/JTBassSynth>
 	a lv2:Plugin , lv2:SimulatorPlugin ;
 	doap:name "JTBassSynth" ;
+	lv2:shortName "BSynth" ;
 	doap:license <http://opensource.org/licenses/GPL-3.0> ;
 	doap:maintainer [
 		a foaf:Person ;
